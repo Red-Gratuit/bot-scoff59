@@ -54,7 +54,7 @@ WELCOME_TEXT = (
 )
 
 SNAPCHAT_URL = "https://snapchat.com/add/lo_celso01"
-TELEGRAM_CHANNEL_URL = "https://t.me/"
+TELEGRAM_CHANNEL_URL = "https://t.me/https://t.me/+10yXBPX7-7s2ZGY0"
 TELEGRAM_CONTACT_URL = "https://t.me/scoff59"
 BOUTIQUE_URL = "https://one-site-one-sanctuary.lovable.app"
 
